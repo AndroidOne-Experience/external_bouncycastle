@@ -39,6 +39,5 @@ android_test {
         "general-tests",
         "mts-art",
     ],
-    host_common_data: [":cts-dalvik-host-test-runner"],
     test_config: "MtsLibcoreBouncyCastleTestCases.xml",
 }
